@@ -1,5 +1,11 @@
-<html><b><h1>Stars War</b></h1> 
-<head>
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>Star Wars</title>
+   </head>
+   <body>
+   </body>
+</hmtl>
 <em><b>Star Wars</em></b> is an American epic space opera franchise, centered on a film series created by George Lucas. It depicts the adventures of various characters "a long time ago in a galaxy far, far away".
 <body>
 The franchise began in 1977 with the release of the film <em><b>Star Wars</em></b> (subtitled <em>Episode IV: A New Hope</em> in 1981[2][3]), which became a worldwide pop culture phenomenon. It was followed by the successful sequels <em><b>The Empire Strikes Back</em></b> (1980) and <em><b>Return of the Jedi</em></b> (1983); these three films constitute the original <em><b>Star Wars</em></b> trilogy. A prequel trilogy was released between 1999 and 2005, which received mixed reactions. A sequel trilogy began in 2015 with the release of <em><b>Star Wars: The Force Awakens</em></b>. All seven films were nominated for <i>Academy Awards</i> (with wins going to the first two films) and have been commercial successes, with a combined box office revenue of $7.075 billion,[4] making <em><b>Star Wars</em></b> the third highest-grossing film series.[5] Spin-off films include <em><b>Star Wars: The Clone Wars</em></b> (2008) and <i><b>Rogue One</i></b> (2016), which is the first in an upcoming series of anthology films.
