@@ -1,4 +1,4 @@
-<html><b><title = Star Wars></b> 
+<html><b><h1>Stars War</b></h1> 
 <head>
 <em><b>Star Wars</em></b> is an American epic space opera franchise, centered on a film series created by George Lucas. It depicts the adventures of various characters "a long time ago in a galaxy far, far away".
 <body>
