@@ -1,4 +1,3 @@
-<!DOCTYPEhtml>
 <html>
    <head>
       <title>Star Wars</title>
